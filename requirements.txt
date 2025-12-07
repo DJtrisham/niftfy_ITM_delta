@@ -1,0 +1,4 @@
+streamlit==1.38.0
+nsepython==2.97
+mibian==0.3.2
+pandas==2.2.2
